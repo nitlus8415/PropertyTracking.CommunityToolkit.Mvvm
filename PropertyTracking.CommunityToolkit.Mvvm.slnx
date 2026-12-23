@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/PropertyTracking.CommunityToolkit.Mvvm.SourceGenerators/PropertyTracking.CommunityToolkit.Mvvm.SourceGenerators.csproj" />
+    <Project Path="src/PropertyTracking.CommunityToolkit.Mvvm.Tests/PropertyTracking.CommunityToolkit.Mvvm.Tests.csproj" />
+    <Project Path="src/PropertyTracking.CommunityToolkit.Mvvm/PropertyTracking.CommunityToolkit.Mvvm.csproj" />
+  </Folder>
+</Solution>
